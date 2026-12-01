@@ -1,0 +1,6 @@
+# Local Netlify state
+.netlify/
+
+# Local editor and taste workflow artifacts
+.impeccable/
+.taste-skill/
